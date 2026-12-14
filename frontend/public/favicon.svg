@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d946ef;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Hand outline -->
+  <path fill="url(#gradient)" d="M50 10c-3 0-5 2-5 5v25c0 1-1 2-2 2s-2-1-2-2V25c0-3-2-5-5-5s-5 2-5 5v20c0 1-1 2-2 2s-2-1-2-2V30c0-3-2-5-5-5s-5 2-5 5v30c0 20 15 35 35 35s35-15 35-35V25c0-3-2-5-5-5s-5 2-5 5v15c0 1-1 2-2 2s-2-1-2-2V20c0-3-2-5-5-5s-5 2-5 5v20c0 1-1 2-2 2s-2-1-2-2V15c0-3-2-5-5-5z"/>
+  <!-- Text bubble -->
+  <circle cx="75" cy="25" r="15" fill="#10b981"/>
+  <text x="75" y="30" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Aa</text>
+</svg>
