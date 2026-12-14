@@ -6,7 +6,7 @@ Real-time ASL & BSL sign language detection and text conversion using MediaPipe 
 ![Python](https://img.shields.io/badge/python-3.9+-blue.svg)
 ![React](https://img.shields.io/badge/react-18.2-blue.svg)
 
-## 🎯 Features
+##  Features
 
 - **Real-time Detection**: Live camera feed with instant gesture recognition
 - **Multi-language Support**: American Sign Language (ASL) & British Sign Language (BSL)
@@ -16,7 +16,7 @@ Real-time ASL & BSL sign language detection and text conversion using MediaPipe 
 - **Accessibility**: High contrast mode, keyboard navigation, screen reader support
 - **Mobile Responsive**: Works on desktop and mobile devices
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 
@@ -33,7 +33,7 @@ Real-time ASL & BSL sign language detection and text conversion using MediaPipe 
 - **Tailwind CSS** - Utility-first CSS framework
 - **WebRTC** - Camera access and video streaming
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Vishwaroop/
@@ -77,7 +77,7 @@ Vishwaroop/
             └── firebase.js
 ```
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -238,7 +238,7 @@ If validation accuracy ≥ 85%, the model and labels are saved to:
 - **Alphabet**: A–I, K–Y (J and Z excluded; motion-based)
 - **Words**: Hello, Thank You, Yes, No, Please, Sorry, Help, Good, Bad, Name, What, Where, When, Who, Why
 
-## 🔒 Firebase Setup (Optional)
+##  Firebase Setup (Optional)
 
 1. Create a Firebase project at [Firebase Console](https://console.firebase.google.com)
 2. Enable Authentication (Anonymous sign-in)
@@ -300,7 +300,7 @@ npm run build
 - [ ] Progress tracking
 - [ ] Community gesture contributions
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please read our contributing guidelines first.
 
@@ -310,11 +310,11 @@ Contributions are welcome! Please read our contributing guidelines first.
 4. Push to the branch
 5. Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - [MediaPipe](https://mediapipe.dev/) - Hand landmark detection
 - [FastAPI](https://fastapi.tiangolo.com/) - Backend framework
