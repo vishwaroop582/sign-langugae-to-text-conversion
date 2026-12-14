@@ -164,7 +164,7 @@ If validation accuracy ≥ 85%, the model and labels are saved to:
 - `backend/model/gesture_model.keras`
 - `backend/model/gesture_labels.json`
 
-## 🔧 Configuration
+##  Configuration
 
 ### Backend Environment Variables
 
@@ -226,7 +226,7 @@ If validation accuracy ≥ 85%, the model and labels are saved to:
 }
 ```
 
-## 🎨 Supported Gestures
+##  Supported Gestures
 
 ### ASL (American Sign Language)
 
@@ -247,7 +247,7 @@ If validation accuracy ≥ 85%, the model and labels are saved to:
 5. Place as `firebase-credentials.json` in backend folder
 6. Add web config to frontend `.env`
 
-## 🧪 Development
+##  Development
 
 ### Running Tests
 
@@ -269,13 +269,13 @@ cd frontend
 npm run build
 ```
 
-## 📈 Performance
+## Performance
 
 - **Frame Rate**: 30 FPS capture, 10 FPS processing (every 3rd frame)
 - **Latency**: < 100ms end-to-end
 - **MediaPipe**: ~12-17ms per frame processing
 
-## 🗺️ Roadmap
+## Roadmap
 
 ### Phase 1 (Current)
 
